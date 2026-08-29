@@ -2,6 +2,10 @@
 .env
 data.pickle
 
+# local-only scratch and settings (may reference live account state)
+_probe_*.py
+.claude/settings.local.json
+
 # build and distribution files that are auto-generated
 build/
 dist/
